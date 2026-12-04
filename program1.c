@@ -24,7 +24,6 @@ else
 printf("child process1 id: %d\n",(int)pid);
 printf("parent process1 id: %d\n",getppid());
 execl("/bin/ls", "/bin/ls", "-r", "-t", "-l", (char *) 0);
-// execl("/home/manju","/home/manju","./a.out",NULL);
-_exit(EXIT_FAILURE); // exec never returns
+_exit(EXIT_FAILURE); 
 }
 }
